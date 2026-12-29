@@ -1,0 +1,20 @@
+{
+  "plan_id": 100000,
+  "signup_time": "2026-12-30 00:00:00",
+  "strategy": "parallel",
+  "stop_on_first_success": false,
+  "lead_ms": 60,
+  "stagger_ms": 15,
+  "pool_size": 12,
+  "request_timeout": 4.0,
+  "retry_interval_ms": 80,
+  "biz_retry_interval_ms": 2000,
+  "max_duration_seconds": 300,
+  "serial_per_target_seconds": 60,
+  "token_freeze_before_sec": 8,
+  "auto_verify_after_run": true,
+  "targets": [
+    { "id": 100001, "projectDateId": 200001, "name": "你的第一志愿项目名称" },
+    { "id": 100002, "projectDateId": 200002, "name": "你的第二志愿项目名称" }
+  ]
+}

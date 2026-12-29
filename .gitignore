@@ -1,0 +1,21 @@
+# 凭据与抓包文件（严禁提交！）
+credentials.json
+*.har
+*.HAR
+
+# 本地配置文件（含个人志愿/计划信息）
+config.json
+config.suggested.json
+
+# 运行产生的日志、结果与快照
+*.log
+报名结果.json
+官方核验结果.json
+计划与项目快照.json
+result*.json
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
